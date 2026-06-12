@@ -1,1 +1,0 @@
-# Rwanda School Management System\nCombines student records, attendance, assessments and school administration.
